@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>НПУ — Головна</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Логотип НПУ" />
+      <span class="brand">Національна поліція України</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="leadership.html">Керівництво</a>
+      <a href="join.html">Вступ</a>
+      <a href="database.html">База працівників</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <button id="themeToggle" class="btn btn-small" aria-label="Змінити тему">🌙</button>
+  </header>
+
+  <main>
+    <section class="hero reveal">
+      <h1>Служимо закону — служимо громаді</h1>
+      <p>Офіційний портал підрозділу. Інформація про керівництво, набір, базу працівників і контакти.</p>
+      <div class="hero-actions">
+        <a class="btn" href="join.html">Подати заявку на вступ</a>
+        <button class="btn btn-outline" id="openApplicationModal">Запитати консультанта</button>
+      </div>
+    </section>
+
+    <section class="cards-grid reveal">
+      <a class="card" href="leadership.html">
+        <h3>Керівництво</h3>
+        <p>Офіційний склад керівників підрозділу.</p>
+      </a>
+      <a class="card" href="database.html">
+        <h3>База працівників</h3>
+        <p>Пошук за жетоном або імʼям.</p>
+      </a>
+      <a class="card" href="join.html">
+        <h3>Вступ</h3>
+        <p>Вимоги, анкета, етапи набору.</p>
+      </a>
+      <a class="card" href="contacts.html">
+        <h3>Контакти</h3>
+        <p>Звʼязок, прийом звернень, адреси.</p>
+      </a>
+    </section>
+  </main>
+
+  <!-- Модальне вікно консультації -->
+  <div id="applicationModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" id="closeApplicationModal" aria-label="Закрити">✕</button>
+      <h2>Швидке звернення</h2>
+      <form id="consultForm">
+        <label>Ваше ім’я
+          <input type="text" id="consName" required />
+        </label>
+        <label>Контакт (Discord / Telegram)
+          <input type="text" id="consContact" required />
+        </label>
+        <label>Питання
+          <textarea id="consQuestion" rows="4" required></textarea>
+        </label>
+        <button class="btn" type="button" id="sendConsult">Надіслати</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2025 НПУ. Всі права захищені.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

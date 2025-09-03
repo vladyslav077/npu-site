@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>НПУ — Вступ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="join">
+  <header class="site-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Логотип НПУ" />
+      <span class="brand">Національна поліція України</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="leadership.html">Керівництво</a>
+      <a href="join.html">Вступ</a>
+      <a href="database.html">База працівників</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <button id="themeToggle" class="btn btn-small" aria-label="Змінити тему">🌙</button>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title reveal">Вступ до підрозділу</h1>
+    <p class="muted reveal">Заповніть анкету. Ми звʼяжемося з вами після розгляду.</p>
+
+    <form id="joinForm" class="form reveal">
+      <div class="form-row">
+        <label>Ваше ім’я
+          <input type="text" id="appName" required />
+        </label>
+        <label>Вік
+          <input type="number" id="appAge" min="14" required />
+        </label>
+      </div>
+      <div class="form-row">
+        <label>Контакт (Discord / Telegram)
+          <input type="text" id="appContact" required />
+        </label>
+        <label>Досвід у фракції
+          <select id="appExperience" required>
+            <option value="">Оберіть…</option>
+            <option>Немає</option>
+            <option>До 3 місяців</option>
+            <option>3–12 місяців</option>
+            <option>Більше року</option>
+          </select>
+        </label>
+      </div>
+      <label>Чому хочете вступити?
+        <textarea id="appMotivation" rows="5" required></textarea>
+      </label>
+      <button class="btn" type="button" id="sendApplication">Надіслати анкету</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 НПУ. Всі права захищені.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

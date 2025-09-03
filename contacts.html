@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>НПУ — Контакти</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="contacts">
+  <header class="site-header">
+    <div class="logo">
+      <img src="images/logo.png" alt="Логотип НПУ" />
+      <span class="brand">Національна поліція України</span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="leadership.html">Керівництво</a>
+      <a href="join.html">Вступ</a>
+      <a href="database.html">База працівників</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <button id="themeToggle" class="btn btn-small" aria-label="Змінити тему">🌙</button>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title reveal">Контакти</h1>
+
+    <div class="cards-grid reveal">
+      <div class="card">
+        <h3>Гаряча лінія</h3>
+        <p class="muted">Пн–Нд, 09:00–21:00</p>
+        <p><strong>+38 (0XX) XXX-XX-XX</strong></p>
+      </div>
+      <div class="card">
+        <h3>Ел. пошта</h3>
+        <p><a href="mailto:info@npu.example">info@npu.example</a></p>
+      </div>
+      <div class="card">
+        <h3>Discord</h3>
+        <p><a href="#">discord.gg/yourlink</a></p>
+      </div>
+    </div>
+
+    <form name="contact" method="POST" data-netlify="true" class="form reveal">
+      <input type="hidden" name="form-name" value="contact" />
+      <label>Ваше ім’я
+        <input type="text" name="name" required />
+      </label>
+      <label>Ел. пошта
+        <input type="email" name="email" required />
+      </label>
+      <label>Повідомлення
+        <textarea name="message" rows="5" required></textarea>
+      </label>
+      <button class="btn" type="submit">Надіслати</button>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 НПУ. Всі права захищені.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
